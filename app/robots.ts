@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/lib/site";
 
-export const dynamic = "force-dynamic";
+// Required for output: "export" in Next 16 — generated at build time.
+export const dynamic = "force-static";
 
 export default function robots(): MetadataRoute.Robots {
   return {
