@@ -34,9 +34,24 @@ TRACKER_URLS = [
 #   NEWMAPSCOMING handled separately (real code, now in site list)
 FALSE_POSITIVE_CODES = {"RAIDS", "ARES", "IRON", "VANGUARD", "AOPG"}
 
+PROXY = "http://127.0.0.1:7897"  # Clash; Roblox/Google 直连沙箱出口 403（2026-11-24 实锤），走代理 200
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+
 def fetch(url, timeout=30):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
-    return urllib.request.urlopen(req, timeout=timeout).read()
+    """Proxy-first, direct-fallback. Accepts str URL or Request object.
+    Roblox/Google need proxy; own site works either way."""
+    last_err = None
+    for mode in ("proxy", "direct"):
+        try:
+            if mode == "proxy":
+                opener = urllib.request.build_opener(urllib.request.ProxyHandler({"http": PROXY, "https": PROXY}))
+            else:
+                opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))  # strip env proxies
+            req = url if isinstance(url, urllib.request.Request) else urllib.request.Request(url, headers={"User-Agent": UA})
+            return opener.open(req, timeout=timeout).read()
+        except Exception as e:
+            last_err = e
+    raise last_err
 
 def fetch_text(url, timeout=30):
     return fetch(url, timeout).decode("utf-8", errors="ignore")
@@ -145,10 +160,12 @@ try:
     key = load_pem_private_key(svc["private_key"].encode(), password=None)
     jwt = (header + b"." + claim + b"." + b64(key.sign(header + b"." + claim, padding.PKCS1v15(), SHA256()))).decode()
     data = urllib.parse.urlencode({"grant_type": "urn:ietf:params:oauth:grant-type:jwt-bearer", "assertion": jwt}).encode()
-    tok = json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=data, method="POST"), timeout=30))["access_token"]
+    # token endpoint via fetch() proxy-first (urlopen direct gets 502 tunnel error)
+    req_tok = urllib.request.Request("https://oauth2.googleapis.com/token", data=data, method="POST")
+    tok = json.loads(fetch(req_tok, timeout=30).decode())
     site_enc = urllib.parse.quote("sc-domain:surviveyourideas.net", safe="")
-    req = urllib.request.Request(f"https://searchconsole.googleapis.com/webmasters/v3/sites/{site_enc}/sitemaps", headers={"Authorization": f"Bearer {tok}"})
-    sm = json.load(urllib.request.urlopen(req, timeout=30))
+    req = urllib.request.Request(f"https://searchconsole.googleapis.com/webmasters/v3/sites/{site_enc}/sitemaps", headers={"Authorization": f"Bearer {tok['access_token']}"})
+    sm = json.loads(fetch(req, timeout=30).decode())
     for s in sm.get("sitemap", []):
         for c in s.get("contents", []):
             lines.append(f"[GSC] sitemap submitted={c.get('submitted')} indexed={c.get('indexed')} (growing weekly = healthy, first weeks 0 is normal)")

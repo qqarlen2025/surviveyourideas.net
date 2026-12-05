@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/2v0s4ayt5kiee.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap","style"]
+:HL["/images/official/icon-512.webp","image"]
+:HL["/images/official/shot-107168990409225.webp","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"zombies","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"words","h":131136,"c":"$Q2"}]]
+0:{"b":"Qnsm2n6vdK876Z8RfAIJE","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

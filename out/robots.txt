@@ -1,0 +1,26 @@
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: ClaudeBot
+User-Agent: Claude-Web
+User-Agent: Claude-User
+User-Agent: Claude-SearchBot
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: GeminiBot
+User-Agent: cc-bots
+Allow: /
+
+User-Agent: Bytespider
+User-Agent: SEMrushBot
+User-Agent: AhrefsBot
+User-Agent: MJ12bot
+User-Agent: DotBot
+User-Agent: PetalBot
+User-Agent: Baiduspider
+User-Agent: YandexBot
+Disallow: /
+
+Sitemap: https://www.surviveyourideas.net/sitemap.xml
