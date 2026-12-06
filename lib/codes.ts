@@ -12,8 +12,14 @@ export type CodeEntry = {
 
 export const CODES_STATE = {
   hasRedemptionSystem: true,
-  lastVerified: "November 24, 2026",
+  lastVerified: "December 6, 2026",
   working: [
+    {
+      code: "CHRISTMASSOON",
+      reward: "5 Lucky Spins",
+      added: "around November 28, 2026",
+      source: "RadioTimes December list (marked NEW) + TechWiser (Nov 28 update) — 2-source cross-check. The game's first Christmas-code drop, timed with the developer's winter-update build-up ahead of the December 5 Christmas Phase 1 event (30+ winter words, Winter Pass). RadioTimes lists it as the newest active code.",
+    },
     {
       code: "100KCCU",
       reward: "5 Lucky Spins",
@@ -48,7 +54,7 @@ export const CODES_STATE = {
       code: "FIRSTUPDATE",
       reward: "Free rewards (first update drop)",
       added: "November 8, 2026",
-      source: "Togame.io (Nov 8) — arrived with the game's first patch. ⚠️ Status contested as of Nov 24: IGN, RadioTimes and GamesRadar list it expired, but Roblox Den still tracked it Nov 19 (unverified 'Check' status). Redeem to find out — nothing to lose.",
+      source: "Togame.io (Nov 8) — arrived with the game's first patch. ⚠️ Status contested: IGN, RadioTimes and GamesRadar list it expired (RadioTimes December list has it in the expired section), but Roblox Den still tracked it Nov 19 and CodeDrop kept it working December 2. Redeem to find out — nothing to lose.",
     },
   ] as CodeEntry[],
   expired: [
@@ -64,6 +70,7 @@ export const CODES_STATE = {
   fakePatterns: [
     "Any WELCOME / RELEASE / SPINFREE code — none has ever existed for this game",
     "Codes promising Cash or Robux — the redemption system only grants spins so far",
+    "100KLIKES — still circulating on TechWiser's November 28 update with invented rewards (Free Spins / 20 Spins); no major outlet confirms it and this game's celebration codes honor CCU and member milestones, not like counts",
   ],
 };
 

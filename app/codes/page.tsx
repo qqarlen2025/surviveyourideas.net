@@ -9,16 +9,16 @@ import { SPIN_ECONOMY } from "@/lib/items";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
 
 export const metadata: Metadata = {
-  title: "Survive Your Ideas Codes (November 2026) — 100KCCU, 1MMEMBERS, SATURDAYISTHEDAY + NEWMAPSCOMING, Checked Daily",
+  title: "Survive Your Ideas Codes (December 2026) — CHRISTMASSOON, 100KCCU, SATURDAYISTHEDAY + More, Checked Daily",
   description:
-    "Working Survive Your Ideas codes as of November 24, 2026: 100KCCU (5 Lucky Spins), 1MMEMBERS (20 Spins), SATURDAYISTHEDAY (10 Lucky Spins), NEWMAPSCOMING (30 Free Spins), BIG5 (5 Lucky Spins) and FIRSTUPDATE (free rewards). THANKYOU expired mid-November. Redemption steps, where new codes come from, and why some listed codes are fake — re-verified every day.",
+    "Working Survive Your Ideas codes as of December 6, 2026: CHRISTMASSOON (5 Lucky Spins, new for the Christmas update), 100KCCU, SATURDAYISTHEDAY (10 Lucky Spins), 1MMEMBERS (20 Spins), NEWMAPSCOMING (30 Free Spins), BIG5 (5 Lucky Spins) and FIRSTUPDATE. THANKYOU expired mid-November. Redemption steps, where new codes come from, and why some listed codes are fake — re-verified every day.",
   alternates: { canonical: "/codes" },
 };
 
 const faqs = [
   {
-    q: "What are the working Survive Your Ideas codes as of November 2026?",
-    a: "Six codes are live as of November 24, 2026: 100KCCU (5 Lucky Spins) dropped November 14 to celebrate the game hitting 100,000 concurrent players; 1MMEMBERS (20 Spins) and SATURDAYISTHEDAY (10 Lucky Spins) both landed November 13 to celebrate the game's community growth; NEWMAPSCOMING landed November 10 with the developer's new-maps teaser and grants 30 Free Spins; BIG5 (5 Lucky Spins) shipped the same day; and FIRSTUPDATE arrived with the game's first update on November 8 — though three major outlets now list it expired, so redeem it soon. THANKYOU, the game's first-ever code, expired around November 14. The active list is cross-checked by GamesRadar, Destructoid, Beebom, IGN and Roblox Den.",
+    q: "What are the working Survive Your Ideas codes as of December 2026?",
+    a: "Seven codes are live as of December 6, 2026: CHRISTMASSOON (5 Lucky Spins) is the newest — the game's first Christmas drop, landed around November 28 ahead of the December 5 Christmas Phase 1 update; 100KCCU (5 Lucky Spins) dropped November 14 to celebrate the game hitting 100,000 concurrent players; 1MMEMBERS (20 Spins) and SATURDAYISTHEDAY (10 Lucky Spins) both landed November 13 to celebrate the game's community growth; NEWMAPSCOMING landed November 10 with the developer's new-maps teaser and grants 30 Free Spins; BIG5 (5 Lucky Spins) shipped the same day; and FIRSTUPDATE arrived with the game's first update on November 8 — though major outlets now list it expired, so redeem it soon. THANKYOU, the game's first-ever code, expired around November 14. The active list is cross-checked by RadioTimes, TechWiser, Beebom and Roblox Den.",
   },
   {
     q: "How do I redeem codes in Survive Your Ideas?",
@@ -26,19 +26,19 @@ const faqs = [
   },
   {
     q: "What do Lucky Spins from codes actually give you?",
-    a: "Spins roll items for your five equipment slots, with rarities from Common to Mythical. Lucky Spins are the alternative roll type to regular spins, which cost $10,000 Cash each — so the five Lucky Spins from 100KCCU are effectively $50,000 of rolls you did not have to grind for. Community guides recommend Lucky Spins as your primary upgrade path while banking Cash for Meta Words.",
+    a: "Spins roll items for your five equipment slots, with rarities from Common to Mythical. Lucky Spins are the alternative roll type to regular spins, which cost $10,000 Cash each — so the five Lucky Spins from 100KCCU are effectively $50,000 of rolls you did not have to grind for. Community guides recommend Lucky Spins as your primary upgrade path while banking Cash for Meta Words — and saving spins for the 35 new items in the Christmas Phase 1 update is the smartest use right now.",
   },
   {
     q: "Why do some sites list Survive Your Ideas codes that don't work?",
-    a: "Two reasons. First, the game is new and fast-moving: the first code only went live on November 7, and slower trackers still show zero codes days later — or copy each other's stale lists. Second, low-quality sites invent plausible strings like WELCOME or RELEASE for any trending game. As of our last check no such codes have ever existed for Survive Your Ideas, and we list every expired code with dates so you can see exactly what shipped and when.",
+    a: "Two reasons. First, the game is new and fast-moving: slower trackers still show stale lists weeks later — or copy each other's expired entries. Second, low-quality sites invent plausible strings like WELCOME or RELEASE for any trending game, and even big sites slip: TechWiser's late-November update still lists a 100KLIKES code that no major outlet has ever confirmed — this game's celebration codes honor CCU and member milestones, not like counts. As of our last check no WELCOME/RELEASE/100KLIKES-style code has ever existed for Survive Your Ideas, and we list every expired code with dates so you can see exactly what shipped and when.",
   },
   {
     q: "When do new Survive Your Ideas codes usually drop?",
-    a: "The game is three weeks into its code era and the pattern is already visible: seven codes shipped in the first two weeks, the first expiry (THANKYOU) hit at day seven, and no new code has dropped since 100KCCU on November 14 — a quiet stretch that fits the developer saving the next wave for the promised new maps. Codes celebrate milestones (100KCCU = 100K concurrent players, 1MMEMBERS = one-million-member group) and update moments (FIRSTUPDATE, NEWMAPSCOMING). The game updates frequently, and the developer communicates through the official group and Discord. We check all of them daily.",
+    a: "The pattern after eight shipped codes is clear: codes celebrate milestones (100KCCU = 100K concurrent players, 1MMEMBERS = one-million-member group), update moments (FIRSTUPDATE, NEWMAPSCOMING) and seasons (CHRISTMASSOON ahead of the December 5 Christmas Phase 1 event). The Christmas update runs until December 20 and 'Phase 1' strongly suggests a second phase later in December — that phase-two launch is the most likely next drop window, and milestone codes for new events are the other candidate. The game updates frequently, and the developer communicates through the official group and Discord. We check all of them daily.",
   },
   {
     q: "Are there any expired Survive Your Ideas codes?",
-    a: "Yes — one. THANKYOU (5 Lucky Spins), the game's very first code from around November 7, expired around November 14 after roughly seven days, confirmed by Destructoid, IGN, GamesRadar, RadioTimes and GamestratWiki. FIRSTUPDATE (November 8) is on watch: IGN, RadioTimes and GamesRadar list it expired while Roblox Den still tracked it active on November 19, so we keep it in the working list with a warning — redeem it soon either way. Every retirement gets an expiry date here, so you always know whether a code you missed is gone forever or just contested.",
+    a: "Yes — THANKYOU (5 Lucky Spins), the game's very first code from around November 7, expired around November 14 after roughly seven days, confirmed by Destructoid, IGN, GamesRadar, RadioTimes and GamestratWiki. FIRSTUPDATE (November 8) is on watch: IGN, RadioTimes and GamesRadar list it expired (RadioTimes' December list moved it to the expired section) while Roblox Den still tracked it active on November 19 and CodeDrop kept it December 2, so we keep it in the working list with a warning — redeem it soon either way. Every retirement gets an expiry date here, so you always know whether a code you missed is gone forever or just contested.",
   },
   {
     q: "Do codes work on mobile and console?",
@@ -59,22 +59,27 @@ export default function CodesPage() {
       {/* Status highlight */}
       <div className="mt-6 rounded-2xl border-2 border-emerald-400 bg-emerald-50 p-5">
         <div className="flex items-start gap-3">
-          <span className="text-2xl">🎉</span>
+          <span className="text-2xl">🎄</span>
           <div>
             <h2 className="font-extrabold text-lg text-slate-900">
-              Status check November 24: six codes live, THANKYOU expired
+              Status check December 6: CHRISTMASSOON is live — seven codes working
             </h2>
             <p className="text-slate-700 mt-1 leading-relaxed text-sm">
-              The working list now stands at <strong>six codes</strong>:
-              100KCCU (the newest, from November 14), SATURDAYISTHEDAY,
-              1MMEMBERS, NEWMAPSCOMING, BIG5 and FIRSTUPDATE.{" "}
-              <strong>THANKYOU — the game&apos;s first-ever code — expired
-              around November 14</strong> after roughly a week, so if you
-              never redeemed it, that roll is gone. FIRSTUPDATE is on the
-              bubble (three outlets call it expired, Roblox Den still had it
-              tracked November 19): redeem it <strong>now</strong> if you
-              haven&apos;t. No new codes have dropped since 100KCCU — the
-              promised new maps are the likely next drop window.
+              The working list now stands at <strong>seven codes</strong>, and
+              the headline is <strong>CHRISTMASSOON (5 Lucky Spins)</strong> —
+              the game&apos;s first Christmas drop, landed around November 28
+              and confirmed by RadioTimes (marked NEW) and TechWiser. It timed
+              with the <strong>December 5 Christmas Phase 1 update</strong>{" "}
+              (30+ winter words, 35 new items, Winter Pass, running until
+              December 20), so bank those spins for the new items.{" "}
+              <strong>THANKYOU expired around November 14</strong> after
+              roughly a week. FIRSTUPDATE is on the bubble (major outlets
+              including RadioTimes&apos; December list call it expired, while
+              Roblox Den had it tracked November 19): redeem it{" "}
+              <strong>now</strong> if you haven&apos;t. With &quot;Phase
+              1&quot; in the event name, a <strong>Phase 2 drop later in
+              December</strong> is the likeliest next code window — we check
+              daily.
             </p>
           </div>
         </div>
@@ -123,9 +128,10 @@ export default function CodesPage() {
           ))}
         </div>
         <p className="mt-3 text-sm text-slate-500">
-          FIRSTUPDATE sits on the bubble: three outlets list it expired, Roblox
-          Den still had it tracked November 19 — it stays in the working list
-          above with a warning until the picture settles.
+          FIRSTUPDATE sits on the bubble: major outlets including RadioTimes&apos;
+          December list mark it expired, while Roblox Den still had it tracked
+          November 19 and CodeDrop kept it December 2 — it stays in the working
+          list above with a warning until the picture settles.
         </p>
       </section>
 
@@ -202,16 +208,17 @@ export default function CodesPage() {
           suspiciously round numbers (100K Cash, 2x Victory), codes named
           WELCOME / RELEASE / SPINFREE — none of which have ever existed
           here — and lists copied from other typing-survival games. As of{" "}
-          {CODES_STATE.lastVerified}, exactly seven codes have ever shipped
-          (100KCCU, 1MMEMBERS, SATURDAYISTHEDAY, NEWMAPSCOMING, BIG5,
-          FIRSTUPDATE and THANKYOU — the last now expired). Beware single-source
-          &quot;new&quot; codes too: a &quot;100KLIKES&quot; code circulating on one
-          low-quality tracker has never been confirmed by any major outlet and
-          follows a naming pattern this game&apos;s developer has never used
-          (celebration codes here honor CCU and member milestones, not like
-          counts). We would rather run an honest verified list than a wall of
-          garbage, and this page becomes the fastest accurate list every time
-          a new wave drops.
+          {CODES_STATE.lastVerified}, exactly eight codes have ever shipped
+          (CHRISTMASSOON, 100KCCU, 1MMEMBERS, SATURDAYISTHEDAY, NEWMAPSCOMING,
+          BIG5, FIRSTUPDATE and THANKYOU — the last now expired). Beware
+          single-source &quot;new&quot; codes too: a &quot;100KLIKES&quot; code
+          circulating on one low-quality tracker — and still listed on
+          TechWiser&apos;s November 28 update — has never been confirmed by any
+          major outlet and follows a naming pattern this game&apos;s developer
+          has never used (celebration codes here honor CCU and member
+          milestones, not like counts). We would rather run an honest verified
+          list than a wall of garbage, and this page becomes the fastest
+          accurate list every time a new wave drops.
         </p>
 
         <h2>Codes History Timeline</h2>
@@ -239,14 +246,22 @@ export default function CodesPage() {
           THANKYOU, the code that started it all, died around{" "}
           <strong>November 14</strong> after roughly seven days — the
           retirement signal every Roblox code watcher expects at this stage.
-          FIRSTUPDATE (November 8) is now on the same bubble: three outlets
+          FIRSTUPDATE (November 8) is now on the same bubble: major outlets
           list it expired while Roblox Den still tracked it November 19, so
-          we keep it listed with a warning. That pacing — seven codes in
-          under two weeks, first expiry at day seven — tells you the
-          developer is actively cycling codes to fuel the game&apos;s
-          growth phase, and the promised new maps are the likely next drop
-          window. When that hits, expect a fresh wave, and this page will
-          have each code with its reward, source and dates within a day.
+          we keep it listed with a warning. Then the code era went quiet for
+          two weeks while the developer built its biggest update yet — and
+          the sixth wave arrived with the winter buildup:{" "}
+          <strong>CHRISTMASSOON</strong> (5 Lucky Spins) landed around{" "}
+          <strong>November 28</strong>, the game&apos;s first seasonal code,
+          timed just ahead of the <strong>December 5 Christmas Phase 1</strong>{" "}
+          event (30+ winter words, 35 new items, a Winter Pass, running until
+          December 20). That pacing — eight codes in a month, one expiry,
+          seasonal drops now in the mix — tells you the developer is actively
+          cycling codes to fuel the game&apos;s growth phase, and with
+          &quot;Phase 1&quot; in the event name, a Phase 2 launch later in
+          December is the likeliest next drop window. When that hits, expect
+          a fresh wave, and this page will have each code with its reward,
+          source and dates within a day.
         </p>
       </section>
 

@@ -10,14 +10,14 @@ import { CASH_META_WORDS, ROBUX_META_WORDS, CASH_META_TOTAL } from "@/lib/meta-w
 export const metadata: Metadata = {
   title: `Survive Your Ideas Wiki — Codes, Words List, Best Words & Guides`,
   description:
-    "The independent Survive Your Ideas wiki: working codes checked daily (NEWMAPSCOMING, BIG5, FIRSTUPDATE + THANKYOU), every confirmed word with counter-play, all 10 Meta Words priced, badges and beginner guides.",
+    "The independent Survive Your Ideas wiki: working codes checked daily (CHRISTMASSOON, 100KCCU + five more), every confirmed word with counter-play, all 10 Meta Words priced, badges and beginner guides.",
   alternates: { canonical: "/" },
 };
 
 const faqs = [
   {
     q: "Are there any working Survive Your Ideas codes right now?",
-    a: "Yes. As of November 18, 2026 there are seven active codes: 100KCCU (5 Lucky Spins, dropped November 14 for the 100K concurrent-players milestone); 1MMEMBERS (20 Spins) and SATURDAYISTHEDAY (10 Lucky Spins), both dropped November 13 to celebrate community milestones; NEWMAPSCOMING (30 Free Spins, dropped November 10 with the new-maps teaser), BIG5 (5 Lucky Spins, also November 10), FIRSTUPDATE (free rewards, from the November 8 update) and THANKYOU (5 Lucky Spins, live since around November 7, confirmed by Destructoid, Dexerto and ProGameGuides). You redeem them through the Codes icon in the upper-left corner of the game. Our codes page is re-checked daily so new drops land there within a day.",
+    a: "Yes. As of December 6, 2026 there are seven active codes: CHRISTMASSOON (5 Lucky Spins) is the newest — the game's first Christmas drop, landed around November 28 ahead of the December 5 Christmas Phase 1 update; 100KCCU (5 Lucky Spins, dropped November 14 for the 100K concurrent-players milestone); 1MMEMBERS (20 Spins) and SATURDAYISTHEDAY (10 Lucky Spins), both dropped November 13 to celebrate community milestones; NEWMAPSCOMING (30 Free Spins, dropped November 10 with the new-maps teaser), BIG5 (5 Lucky Spins, also November 10), and FIRSTUPDATE (free rewards, from the November 8 update — though major outlets now list it expired, so redeem it soon). THANKYOU expired around November 14. You redeem them through the Codes icon in the upper-left corner of the game. Our codes page is re-checked daily so new drops land there within a day.",
   },
   {
     q: "What is Survive Your Ideas on Roblox?",
@@ -166,7 +166,7 @@ export default function Home() {
           {
             href: "/codes",
             title: "Codes (Checked Daily)",
-            body: "100KCCU, 1MMEMBERS, SATURDAYISTHEDAY, NEWMAPSCOMING, BIG5, FIRSTUPDATE and THANKYOU are all live right now — 70+ Spins across seven drops. We watch the official group, the developer's channels and the big trackers daily, so the next drop lands here with its reward and date before the stale sites update.",
+            body: "CHRISTMASSOON leads seven working codes right now (70+ Spins total) — the first Christmas drop, timed with the December 5 Christmas Phase 1 update. We watch the official group, the developer's channels and the big trackers daily, so the next drop (Phase 2 is the likely window) lands here with its reward and date before the stale sites update.",
             tag: "7 working codes",
           },
           {
