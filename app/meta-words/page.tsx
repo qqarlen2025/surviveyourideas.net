@@ -9,6 +9,7 @@ import {
   CASH_META_TOTAL,
 } from "@/lib/meta-words";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Survive Your Ideas Meta Words — All 10 Prices & Effects (November 2026)",
@@ -58,6 +59,7 @@ export default function MetaWordsPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Meta Words" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       <section className="prose-syi mt-8 max-w-none">
         <h2>The Slash-Command Arsenal, Fully Priced</h2>

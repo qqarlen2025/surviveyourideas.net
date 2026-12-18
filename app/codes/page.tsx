@@ -7,6 +7,8 @@ import { CODES_STATE, REDEEM_STEPS } from "@/lib/codes";
 import { SITE } from "@/lib/site";
 import { SPIN_ECONOMY } from "@/lib/items";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraSmartlink } from "@/components/AdsterraSmartlink";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Survive Your Ideas Codes (December 2026) — CHRISTMASSOON, 100KCCU, SATURDAYISTHEDAY + More, Checked Daily",
@@ -55,6 +57,7 @@ export default function CodesPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Codes" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       {/* Status highlight */}
       <div className="mt-6 rounded-2xl border-2 border-emerald-400 bg-emerald-50 p-5">
@@ -262,6 +265,11 @@ export default function CodesPage() {
           December is the likeliest next drop window. When that hits, expect
           a fresh wave, and this page will have each code with its reward,
           source and dates within a day.
+         When you are done here, the 
+          <AdsterraSmartlink className="text-arcane-700 font-bold hover:underline">
+            browse other Roblox game wikis
+          </AdsterraSmartlink>{' '}
+          are one click away.
         </p>
       </section>
 

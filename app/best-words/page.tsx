@@ -4,6 +4,7 @@ import PageHero from "@/components/PageHero";
 import FaqSection from "@/components/FaqSection";
 import { WORDS } from "@/lib/words";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Best Words to Type in Survive Your Ideas — Ranked by Situation",
@@ -135,6 +136,7 @@ export default function BestWordsPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Best Words" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       <section className="prose-syi mt-8 max-w-none">
         <h2>The Short Answer, Then The Real One</h2>

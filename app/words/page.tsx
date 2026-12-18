@@ -4,6 +4,7 @@ import PageHero from "@/components/PageHero";
 import FaqSection from "@/components/FaqSection";
 import { WORDS, WORD_CATEGORIES, UNKNOWN_WORD_BEHAVIOR, DIARY_TARGET } from "@/lib/words";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Survive Your Ideas Words List — All Confirmed Words (November 2026)",
@@ -53,6 +54,7 @@ export default function WordsPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Words" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       <section className="prose-syi mt-8 max-w-none">
         <h2>Every Confirmed Word, With Evidence</h2>

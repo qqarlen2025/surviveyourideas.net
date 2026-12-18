@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { SITE, TOOL_PAGES } from "@/lib/site";
 import FaqSection from "@/components/FaqSection";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 import { CODES_STATE } from "@/lib/codes";
 import { WORDS } from "@/lib/words";
 import { CASH_META_WORDS, ROBUX_META_WORDS, CASH_META_TOTAL } from "@/lib/meta-words";
@@ -131,6 +132,7 @@ export default function Home() {
       </div>
 
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       {/* TOOLS */}
       <section className="mt-10">
@@ -312,6 +314,7 @@ export default function Home() {
       </section>
 
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       <FaqSection faqs={faqs} />
     </div>

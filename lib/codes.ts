@@ -12,8 +12,26 @@ export type CodeEntry = {
 
 export const CODES_STATE = {
   hasRedemptionSystem: true,
-  lastVerified: "December 6, 2026",
+  lastVerified: "December 18, 2026",
   working: [
+    {
+      code: "NEWMODESCOMING",
+      reward: "20 Spins",
+      added: "December 5, 2026",
+      source: "Dexerto (Dec 13 update, marked NEW) + GachaPocket (Dec 5 check) + BloxArchive (Dec 17, confirmed working) — 3-source cross-check. Shipped with the Christmas Phase 1 event.",
+    },
+    {
+      code: "250CORN",
+      reward: "250 Corn",
+      added: "December 5, 2026",
+      source: "Dexerto (Dec 13 update, marked NEW) + GachaPocket (Dec 5 check) + BloxArchive (Dec 17, verifying) — 3-source cross-check. First non-Spin reward code in the game.",
+    },
+    {
+      code: "100KLIKES",
+      reward: "1 Big Like",
+      added: "November 21, 2026",
+      source: "Dexerto (Dec 13 update, marked NEW) + GachaPocket (Nov 21) + BloxArchive (Dec 17, confirmed working) — 3-source cross-check. Celebration code for the 100K-likes milestone; earlier flagged as fake on TechWiser (Nov 28) but now confirmed by major outlets.",
+    },
     {
       code: "CHRISTMASSOON",
       reward: "5 Lucky Spins",
@@ -69,8 +87,7 @@ export const CODES_STATE = {
   // Known fake codes circulating from low-quality sites — warn section.
   fakePatterns: [
     "Any WELCOME / RELEASE / SPINFREE code — none has ever existed for this game",
-    "Codes promising Cash or Robux — the redemption system only grants spins so far",
-    "100KLIKES — still circulating on TechWiser's November 28 update with invented rewards (Free Spins / 20 Spins); no major outlet confirms it and this game's celebration codes honor CCU and member milestones, not like counts",
+    "Codes promising Cash or Robux — the redemption system only grants Spins/Lucky Spins/Corn so far",
   ],
 };
 

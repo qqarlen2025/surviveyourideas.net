@@ -4,6 +4,7 @@ import PageHero from "@/components/PageHero";
 import FaqSection from "@/components/FaqSection";
 import { SITE } from "@/lib/site";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Survive Your Ideas Update Log — Every Tracked Change (November 2026)",
@@ -142,6 +143,7 @@ export default function UpdatesPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Update Log" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       <section className="prose-syi mt-8 max-w-none">
         <h2>Why Track Updates At All</h2>

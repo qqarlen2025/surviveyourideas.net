@@ -5,6 +5,7 @@ import FaqSection from "@/components/FaqSection";
 import SpinPlanner from "@/components/SpinPlanner";
 import { SPIN_ECONOMY } from "@/lib/items";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Survive Your Ideas Spin Planner — Lucky Spins vs $10,000 Cash Rolls",
@@ -53,6 +54,7 @@ export default function SpinPlannerPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Spin Planner" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       <section className="prose-syi mt-8 max-w-none">
         <h2>The Spin Economy, Made Visible</h2>

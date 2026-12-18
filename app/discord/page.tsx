@@ -4,6 +4,7 @@ import PageHero from "@/components/PageHero";
 import FaqSection from "@/components/FaqSection";
 import { SITE } from "@/lib/site";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Survive Your Ideas Discord & Official Links — Where News Actually Lands",
@@ -48,6 +49,7 @@ export default function DiscordPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Discord & Links" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       {/* Official channels */}
       <section className="mt-8 grid md:grid-cols-3 gap-5">

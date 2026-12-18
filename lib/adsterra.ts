@@ -38,3 +38,15 @@ export const ADSTERRA_BANNER_CONTENT = {
   width: 728,
   height: 90,
 };
+
+// Scheme A additions (2026-12-12, BAI-verified layout):
+// In-article native — the old header NativeBanner unit moved in-article (better position, same key).
+export const ADSTERRA_NATIVE_INARTICLE = {
+  key: "19c780996c1aaa95e90f4fea167940a3",
+  scriptUrl: "https://bauval.org/21/19c780996c1aaa95e90f4fea167940a3",
+};
+
+// Smartlink — URL accents on related-text links. Empty = renders as plain span.
+export const ADSTERRA_SMARTLINK = {
+  url: "https://araplhn.org/4/f1713e428ad197c40109bd9d4ff9b0dd?psid=syi",
+};

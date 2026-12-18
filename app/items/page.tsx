@@ -4,6 +4,7 @@ import PageHero from "@/components/PageHero";
 import FaqSection from "@/components/FaqSection";
 import { LOADOUT_ITEMS, RARITIES, SPIN_ECONOMY } from "@/lib/items";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Survive Your Ideas Items & Spins — Rarities, Loadout Slots, Spin Economy",
@@ -53,6 +54,7 @@ export default function ItemsPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Items & Spins" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       <section className="prose-syi mt-8 max-w-none">
         <h2>The Five-Slot Loadout System</h2>

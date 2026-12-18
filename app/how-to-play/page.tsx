@@ -5,6 +5,7 @@ import FaqSection from "@/components/FaqSection";
 import { SITE } from "@/lib/site";
 import { REDEEM_STEPS } from "@/lib/codes";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "How to Play Survive Your Ideas — Beginner Guide (November 2026)",
@@ -54,6 +55,7 @@ export default function HowToPlayPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "How to Play" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       <section className="prose-syi mt-8 max-w-none">
         <h2>The One-Paragraph Version</h2>

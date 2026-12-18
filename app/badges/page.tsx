@@ -5,6 +5,7 @@ import FaqSection from "@/components/FaqSection";
 import { BADGES } from "@/lib/items";
 import { DIARY_TARGET } from "@/lib/words";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Survive Your Ideas Badges — All 8 Requirements & Tips (Official Data)",
@@ -62,6 +63,7 @@ export default function BadgesPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Badges" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       <section className="prose-syi mt-8 max-w-none">
         <h2>All 8 Badges, Straight From The Source</h2>

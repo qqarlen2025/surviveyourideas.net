@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { AdsterraNativeBanner } from "@/components/AdsterraNativeBanner";
 import { AdsterraSocialBar } from "@/components/AdsterraSocialBar";
 import { AdsterraBannerMobile } from "@/components/AdsterraBannerMobile";
 import { AdsterraPopunder } from "@/components/AdsterraPopunder";
@@ -65,7 +64,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <Header />
-        {ADSTERRA_ENABLED && <AdsterraNativeBanner />}
         {ADSTERRA_ENABLED && <AdsterraBannerMobile />}
         <main className="mx-auto max-w-6xl px-4 py-8">{children}</main>
         <Footer />

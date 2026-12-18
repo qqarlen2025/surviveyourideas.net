@@ -5,6 +5,7 @@ import FaqSection from "@/components/FaqSection";
 import CashPlanner from "@/components/CashPlanner";
 import { CASH_META_TOTAL } from "@/lib/meta-words";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Survive Your Ideas Cash Planner — When You Can Afford Each Meta Word",
@@ -53,6 +54,7 @@ export default function CashPlannerPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Cash Planner" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       <section className="prose-syi mt-8 max-w-none">
         <h2>Why A Cash Planner (And Not Another Prices List)</h2>

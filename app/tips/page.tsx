@@ -4,6 +4,7 @@ import PageHero from "@/components/PageHero";
 import FaqSection from "@/components/FaqSection";
 import { WORDS } from "@/lib/words";
 import { AdsterraBannerContent } from "@/components/AdsterraBannerContent";
+import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 
 export const metadata: Metadata = {
   title: "Survive Your Ideas Tips — How to Win & Survive Longer",
@@ -53,6 +54,7 @@ export default function TipsPage() {
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Tips" }]}
       />
       <AdsterraBannerContent />
+      <AdsterraNativeInArticle />
 
       <section className="prose-syi mt-8 max-w-none">
         <h2>The Hierarchy Of Skills</h2>
