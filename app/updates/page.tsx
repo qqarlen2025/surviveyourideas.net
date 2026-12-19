@@ -54,6 +54,14 @@ type UpdateEntry = {
 
 const UPDATES: UpdateEntry[] = [
   {
+    date: "December 18, 2026",
+    title: "Christmas Phase 1 event ends December 20 — last days to finish Winter Pass tiers 23–30",
+    evidence: "official",
+    body: "The Roblox API timestamp jumped from December 10 (last checked) to 2026-12-18T05:10Z — an 8-day gap that covers the full run of the Christmas Phase 1 event (Dec 5–20: 30+ winter words including Krampus, reindeer, nutcracker, snowball, ski; upgrades to Christmas/Santa/Snowman; 35 new items; 30+ new badges; daily rewards; Winter Pass with 30 tiers). Tiers 23–30 of the Winter Pass cannot be purchased — only earned by playing — and the event ends in ~2 days. The Dec 18 patch itself ships no new code or new named mechanic per tracker cross-check (GachaPocket 12-05 / BloxArchive 12-17 / Dexerto 12-13 / newgame.co.jp / ofzenandcomputing). 110CCU (20 Spins, Nov 25 milestone code) was added to the codes list Dec 19 as the only tracker-only code this round — GachaPocket + BloxArchive, 2-source confirmed. PRISON alert flagged by the daily check is a single-source false positive (no SYI listing on any of the five trackers checked).",
+    wikiImpact:
+      "Codes list bumped to 11 working codes (added 110CCU). Update log gained this entry recording the 8-day API timestamp gap + event window. Winter Pass tier-23–30 deadline flagged for players who bought Premium/Premium+. Word catalog: Phase 1's 30+ winter words (Krampus, reindeer, nutcracker, snowball, ski — named in community/official trackers) flagged as pending catalog entries; not yet added to /words until a ≥2-source naming check passes.",
+  },
+  {
     date: "November 14, 2026",
     title: "Fifth code: 100KCCU fires at the 100K concurrent-players milestone",
     evidence: "official",

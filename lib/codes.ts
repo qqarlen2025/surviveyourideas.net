@@ -74,6 +74,12 @@ export const CODES_STATE = {
       added: "November 8, 2026",
       source: "Togame.io (Nov 8) — arrived with the game's first patch. ⚠️ Status contested: IGN, RadioTimes and GamesRadar list it expired (RadioTimes December list has it in the expired section), but Roblox Den still tracked it Nov 19 and CodeDrop kept it working December 2. Redeem to find out — nothing to lose.",
     },
+    {
+      code: "110CCU",
+      reward: "20 Spins",
+      added: "November 25, 2026",
+      source: "GachaPocket (Dec 5 check, 20 spins, Nov 25) + BloxArchive (Dec 17, 20 Spins, Nov 24) — 2-source cross-check. 110K concurrent players milestone code (CCU peaked ~82K on Nov 15 per this wiki's API tracking; game has since passed 100K+ milestone territory per Roblox API). Added Dec 19.",
+    },
   ] as CodeEntry[],
   expired: [
     {
