@@ -9,7 +9,7 @@ import { AdsterraNativeInArticle } from "@/components/AdsterraNativeInArticle";
 export const metadata: Metadata = {
   title: "Survive Your Ideas Update Log — Every Tracked Change (November 2026)",
   description:
-    "Survive Your Ideas update history from the official Roblox API: launch (Oct 6), the early-November content wave with 40+ new words and Word Mastery (community-tracked), the code system arrival and all seven codes (100KCCU, 1MMEMBERS, SATURDAYISTHEDAY, NEWMAPSCOMING, BIG5, FIRSTUPDATE, THANKYOU), the near-daily patch rhythm, plus what each change means for this wiki's data.",
+    "Survive Your Ideas update history from the official Roblox API: launch (Oct 6), the early-November content wave with 40+ new words and Word Mastery (community-tracked), the code system arrival and all twelve codes (100KCCU, 1MMEMBERS, SATURDAYISTHEDAY, NEWMAPSCOMING, BIG5, FIRSTUPDATE, THANKYOU, NEWMODESCOMING, 250CORN, 100KLIKES, CHRISTMASSOON, 110CCU), the Christmas Phase 1 event window, plus what each change means for this wiki's data.",
   alternates: { canonical: "/updates" },
 };
 
@@ -53,6 +53,14 @@ type UpdateEntry = {
 };
 
 const UPDATES: UpdateEntry[] = [
+  {
+    date: "December 19, 2026",
+    title: "Christmas Phase 1 final-day patch — event closes December 20",
+    evidence: "api",
+    body: "The Roblox API timestamp advanced from December 18 (05:10Z) to 2026-12-19T18:13Z (~14h later). The patch ships no new named content per five-source cross-check (surviveyourideas.wiki Dec 19 / Geschampionship Dec 19 / LootSheep Dec 14 / newgame.co.jp Dec 9 / RBXWikis Dec): the Christmas Phase 1 event window (Dec 5–20) remains unchanged, and the game title still reads 🎄 Survive Your Ideas. This is the final-day patch inside the event window — the Winter Pass tiers 23–30 earn-only deadline falls December 20 (event end), and daily rewards continue through that date. No new code, no new word, no new mechanic detected across the five trackers. The Dec 18 entry above already covers the full Phase 1 feature set (30+ winter words, 35 items, 30+ badges, Winter Pass).",
+    wikiImpact:
+      "Update log gained this entry. Codes list unchanged at 12 working codes (no new code signal from any tracker this round). Phase 1 winter words (Krampus, reindeer, nutcracker, snowball, ski) still pending /words catalog entries until a ≥2-source naming check passes. Winter Pass tier-23–30 deadline flag (added Dec 18) remains current — event ends Dec 20.",
+  },
   {
     date: "December 18, 2026",
     title: "Christmas Phase 1 event ends December 20 — last days to finish Winter Pass tiers 23–30",
@@ -146,7 +154,7 @@ export default function UpdatesPage() {
     <div>
       <PageHero
         title="Survive Your Ideas Update Log"
-        subtitle={`${UPDATES.length} tracked entries · evidence-tiered · last verified November 18, 2026`}
+        subtitle={`${UPDATES.length} tracked entries · evidence-tiered · last verified December 19, 2026`}
         image="/images/official/shot-81392951073628.webp"
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Update Log" }]}
       />
