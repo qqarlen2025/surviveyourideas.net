@@ -54,6 +54,14 @@ type UpdateEntry = {
 
 const UPDATES: UpdateEntry[] = [
   {
+    date: "December 21, 2026",
+    title: "Christmas Phase 1 post-event patch — event closed December 20, game returns to regular cadence",
+    evidence: "api",
+    body: "The Roblox API timestamp advanced from December 19 (18:13Z) to 2026-12-20T19:20Z (~25h later). The patch lands one day after the Christmas Phase 1 event window closed (Dec 5–20) — it is the post-event cleanup patch, not new content. Five-source cross-check (surviveyourideas.wiki Dec 20 / Geschampionship Dec 20 / LootSheep Dec 14 / newgame.co.jp Dec 20 / RBXWikis Dec) confirms: no new named words, items, mechanics or codes; the game title still reads 🎄 Survive Your Ideas but the Phase 1 event banner is now closed. The SLAYER alert flagged by the daily check is a confirmed cross-game false positive — every SYI tracker (PocketGamer Dec 19 listing 10 codes, Bloxdatabase Dec 15 listing 7) shows no SLAYER code for this game. Daily rewards and Winter Pass earn-only tiers (23–30) ended with the event close on December 20; Phase 2 is not yet announced.",
+    wikiImpact:
+      "Update log gained this entry. Codes list unchanged at 12 working codes (no new code signal from any of the five trackers this round). Phase 1 winter words (Krampus, reindeer, nutcracker, snowball, ski) still pending /words catalog entries until a ≥2-source naming check passes. Winter Pass deadline flag is now historical — event closed Dec 20. No deploy-triggering data changes.",
+  },
+  {
     date: "December 19, 2026",
     title: "Christmas Phase 1 final-day patch — event closes December 20",
     evidence: "api",
@@ -154,7 +162,7 @@ export default function UpdatesPage() {
     <div>
       <PageHero
         title="Survive Your Ideas Update Log"
-        subtitle={`${UPDATES.length} tracked entries · evidence-tiered · last verified December 19, 2026`}
+        subtitle={`${UPDATES.length} tracked entries · evidence-tiered · last verified December 21, 2026`}
         image="/images/official/shot-81392951073628.webp"
         breadcrumb={[{ href: "/", label: "Home" }, { label: "Update Log" }]}
       />
