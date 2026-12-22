@@ -55,6 +55,14 @@ type UpdateEntry = {
 const UPDATES: UpdateEntry[] = [
   {
     date: "December 21, 2026",
+    title: "Battle Royale mode event starts December 20 — new play mode lands post-Christmas",
+    evidence: "official",
+    body: "The Roblox API timestamp advanced from December 20 (19:20Z) to 2026-12-21T18:51Z. The patch coincides with the official start of the Battle Royale Mode event (Dec 20 17:54Z – Dec 25/26 17:54Z) — a new playable mode where players parachute onto Bloxy Bay (a new island town with Bloxy Cola factory), scavenge loot, drive cars, dodge a closing storm and compete to be the last survivor alive. New in-play elements: rainbow pencils, cars, houses/shops/farm/factory loot zones, storm circle and a Battle Royale teleporter. Two-source confirmation: newgame.co.jp event page (Dec 20 17:54:26 start, 大逃殺模式「Last one standing wins!」) and Loosheep (LIVE, Dec 20–26, full event description). The December 21 daily-check flagged an FNAF code alert — confirmed as a cross-game false positive (no FNAF/SYI code listed by any of five trackers checked: bloxdatabase Dec 15 / PocketGamer / newgame.co.jp / Beebom Dec 5 / bloxarchive Dec). Codes list unchanged at 12 working codes (PocketGamer Dec 22 lists 10 active + 2 new NEWMODESCOMING/250CORN matching our 12-code set; Bloxdatabase Dec 15 lists 7, lagging tracker). Phase 2 content not yet announced; watch for Phase 2 teaser after Battle Royale mode closes Dec 26.",
+    wikiImpact:
+      "Update log gained this entry. New in-play mode (Battle Royale on Bloxy Bay) logged — the first new play mode since launch (Nov 8). No new codes this round (FNAF alert is a confirmed cross-game false positive). /words catalog: no new winter words confirmed as catalog entries yet (Krampus/reindeer/nutcracker/snowball/ski still pending ≥2-source naming check). Winter Pass tier-23–30 earn-only window has closed with the event end Dec 20. No deploy-triggering code changes.",
+  },
+  {
+    date: "December 20, 2026",
     title: "Christmas Phase 1 post-event patch — event closed December 20, game returns to regular cadence",
     evidence: "api",
     body: "The Roblox API timestamp advanced from December 19 (18:13Z) to 2026-12-20T19:20Z (~25h later). The patch lands one day after the Christmas Phase 1 event window closed (Dec 5–20) — it is the post-event cleanup patch, not new content. Five-source cross-check (surviveyourideas.wiki Dec 20 / Geschampionship Dec 20 / LootSheep Dec 14 / newgame.co.jp Dec 20 / RBXWikis Dec) confirms: no new named words, items, mechanics or codes; the game title still reads 🎄 Survive Your Ideas but the Phase 1 event banner is now closed. The SLAYER alert flagged by the daily check is a confirmed cross-game false positive — every SYI tracker (PocketGamer Dec 19 listing 10 codes, Bloxdatabase Dec 15 listing 7) shows no SLAYER code for this game. Daily rewards and Winter Pass earn-only tiers (23–30) ended with the event close on December 20; Phase 2 is not yet announced.",
