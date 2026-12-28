@@ -54,6 +54,14 @@ type UpdateEntry = {
 
 const UPDATES: UpdateEntry[] = [
   {
+    date: "December 28, 2026",
+    title: "New game update — Battle Royale event post-patch, no new content detected",
+    evidence: "api",
+    body: "The Roblox API timestamp advanced from 2026-12-21T18:51Z to 2026-12-28T00:25Z (~5.4 days later — the first game-update alert since the December 21 entry; 12-22 through 12-27 daily checks all ran against the same Dec 21 baseline with no alert). The patch lands 3 hours before this daily check ran, inside the day after the Battle Royale event window closed Dec 25/26. Two WebSearch cross-checks (8 sources, freshness d3–d7) found no new content: (1) codes — bloxodes Dec 25 lists only 2 active (NEWMODESCOMING / 100KLIKES), robloxden Dec 22 lists 5 active matching our in-site 12-code set, rbxscoop Dec 26 shows 'Survive Your Ideas 2 Live' — all consistent with our codes.ts, no new code signal; (2) content — games.gg / gam3s.gg (550-word list incl. 30+ Christmas words, Battle Royale Dec 19–25) and nanolobster Dec 24 (0 active codes, 6 expired, last-game-update Dec 8 per its own data) contain no December 27–28 new content. The daily-check flagged an FNAF code alert — confirmed as a 7th-round cross-game false positive (no FNAF listed for Survive Your Ideas by any source checked this round). The game title still reads 🎄 Survive Your Ideas, so this is the post-event patch, not a new themed window. If Phase 2 is announced the 🎄 title will likely change — watch the next daily-check for that signal.",
+    wikiImpact:
+      "Update log gained this entry. Codes list unchanged at 12 working codes (no new-code signal from 8 sources; bloxodes Dec 25 + robloxden Dec 22 both consistent with our set). No new content page this round — five-source cross-check returned zero new boss/map/mechanic/word signals. FNAF alert logged as cross-game false positive (7th round for this code name; PLAYER/RAIDS/SLAYER/FNAF whitelist suggestion carries 13 rounds now, still pending in main session). /words catalog: Krampus/reindeer/nutcracker/snowball/ski still pending a ≥2-source naming check. No deploy-triggering data changes.",
+  },
+  {
     date: "December 21, 2026",
     title: "Battle Royale mode event starts December 20 — new play mode lands post-Christmas",
     evidence: "official",
